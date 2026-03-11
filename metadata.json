@@ -1,0 +1,8 @@
+{
+  "name": "CareerTech",
+  "description": "A comprehensive career readiness platform that helps students and professionals bridge skill gaps, optimize resumes, and find dream jobs using AI-powered insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
